@@ -1,4 +1,4 @@
-# SAM-PoW v11 synthetic validation
+# SAM-PoW v11 validation
 
 Python 3.10+ standard library only. No external packages or cloud account required.
 
