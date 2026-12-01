@@ -1,0 +1,13 @@
+access_ms,granularity,workers,requests,modeled_io_service_ms,mean_completion_ms,p95_completion_ms,throughput_per_s
+0.05,fragment_bytes,1,48,10.412,341.67,641.503,71.71
+0.05,fragment_bytes,4,48,10.412,258.621,482.473,95.37
+0.05,fragment_bytes,8,48,10.412,258.621,482.473,95.37
+0.05,whole_blocks,1,48,22.4,635.383,1192.964,38.56
+0.05,whole_blocks,4,48,22.4,552.334,1033.934,44.5
+0.05,whole_blocks,8,48,22.4,552.334,1033.934,44.5
+0.5,fragment_bytes,1,48,68.012,1752.87,3291.103,13.98
+0.5,fragment_bytes,4,48,68.012,1669.821,3132.073,14.69
+0.5,fragment_bytes,8,48,68.012,1669.821,3132.073,14.69
+0.5,whole_blocks,1,48,80.0,2046.583,3842.564,11.97
+0.5,whole_blocks,4,48,80.0,1963.534,3683.534,12.49
+0.5,whole_blocks,8,48,80.0,1963.534,3683.534,12.49

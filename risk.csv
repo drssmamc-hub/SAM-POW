@@ -1,0 +1,9 @@
+profile,weights,score,c,r,logical_bytes
+low,equal,0.12,16,1,1049600
+low,sensitivity_heavy,0.11,16,1,1049600
+medium,equal,0.5,32,3,2103296
+medium,sensitivity_heavy,0.5,32,3,2103296
+high,equal,0.84,64,3,4206592
+high,sensitivity_heavy,0.87,64,3,4206592
+sensitive,equal,0.28,16,1,1049600
+sensitive,sensitivity_heavy,0.64,32,3,2103296

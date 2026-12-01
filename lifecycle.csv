@@ -1,0 +1,7 @@
+scenario,allowed
+initial,True
+local_deleted_before_expiry,True
+expiry,False
+revocation,False
+version_change,False
+tampered_record,False

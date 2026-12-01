@@ -1,0 +1,4 @@
+workers,requests,throughput_per_s,mean_service_ms,p95_service_ms
+1,48,255.23,3.588,4.472
+4,48,147.32,26.538,57.001
+8,48,118.77,64.799,146.28

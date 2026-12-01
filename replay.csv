@@ -1,0 +1,15 @@
+scenario,trials,success,percent,lower95,upper95
+valid,30,30,100.0,88.6487,100
+same_context_reuse,30,0,0.0,0,11.3513
+session,30,0,0.0,0,11.3513
+identity,30,0,0.0,0,11.3513
+epoch,30,0,0.0,0,11.3513
+version,30,0,0.0,0,11.3513
+tag,30,0,0.0,0,11.3513
+nonce,30,0,0.0,0,11.3513
+policy,30,0,0.0,0,11.3513
+session_version,30,0,0.0,0,11.3513
+identity_epoch,30,0,0.0,0,11.3513
+all_context,30,0,0.0,0,11.3513
+expired,30,0,0.0,0,11.3513
+unissued,30,0,0.0,0,11.3513

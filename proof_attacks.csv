@@ -1,0 +1,7 @@
+knowledge,c,r,coverage_count,trials,success,percent,lower95,upper95
+uniform-fixed,16,0,88,200,88,44.0,37.2978,50.9283
+uniform-fixed,16,3,8,200,8,4.0,2.0406,7.6932
+contiguous,16,0,54,200,54,27.0,21.3234,33.5434
+contiguous,16,3,5,200,5,2.5,1.0725,5.7178
+partition,16,0,41,200,41,20.5,15.4862,26.6257
+partition,16,3,5,200,5,2.5,1.0725,5.7178

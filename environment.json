@@ -1,0 +1,12 @@
+{
+  "seed": 20261201,
+  "python": "3.13.5",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "logical_cpus": 5,
+  "file_bytes": 65536000,
+  "block_bytes": 65536,
+  "fragment_bytes": 64,
+  "partitions": 20,
+  "scope": "synthetic local; no actual TLS/cloud; shared host"
+}
